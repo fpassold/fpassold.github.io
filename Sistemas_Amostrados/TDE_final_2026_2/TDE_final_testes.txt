@@ -1,0 +1,66 @@
+>> 
+>> pwd
+ans = /Users/fernandopassold/Documents/GitHub/fpassold.github.io/Sistemas_Amostrados/TDE_final_2026_2
+>> 
+>> % Resolvendo partes da atividade integrativa final à título de teste
+>> 
+>> inicio
+> Vetor de entrada x com 4000 pontos
+> Realizando FFT de N = 4000 pontos
+> Freq. de Nyquist = 10000 (Hz)
+> Número de bins válidos (unilateral) = 2001
+> Freq. Máxima do Espectro = 10000 (Hz) em f(2001)
+> Resolução frequencial = 5 (Hz)
+
+Magnitude usada como referência = 0.55 (Volts) em f(200)=1000 (Hz)
+Magnitude usada como limiar <= 0.0006 (mean)
+Encontradas 3 frequências dominantes
+|     # |    Freq  |  |X(w)|  |    %    |    dB  |   Fase  |
+|   200 |  1000.00 |  0.55000 | 100.000 |   0.00 |  -28.65 | <-- Valor base (referência)
+|   500 |  2500.00 |  0.35000 |  63.636 |  -3.93 |  -28.65 |
+|    12 |    60.00 |  0.30000 |  54.545 |  -5.26 |  -28.65 |
+Filtro Passa-Alta:
+error: 'butter' undefined near line 29, column 15
+error: called from
+    inicio at line 29 column 13
+>> 
+>> close all; clear all; clc
+>> inicio
+> Vetor de entrada x com 4000 pontos
+> Realizando FFT de N = 4000 pontos
+> Freq. de Nyquist = 10000 (Hz)
+> Número de bins válidos (unilateral) = 2001
+> Freq. Máxima do Espectro = 10000 (Hz) em f(2001)
+> Resolução frequencial = 5 (Hz)
+
+Magnitude usada como referência = 0.55 (Volts) em f(200)=1000 (Hz)
+Magnitude usada como limiar <= 0.0006 (mean)
+Encontradas 3 frequências dominantes
+|     # |    Freq  |  |X(w)|  |    %    |    dB  |   Fase  |
+|   200 |  1000.00 |  0.55000 | 100.000 |   0.00 |  -28.65 | <-- Valor base (referência)
+|   500 |  2500.00 |  0.35000 |  63.636 |  -3.93 |  -28.65 |
+|    12 |    60.00 |  0.30000 |  54.545 |  -5.26 |  -28.65 |
+Filtro Passa-Alta:
+
+Transfer function 'H1' from input 'u1' to output ...
+
+                        s^3                   
+ y1:  ----------------------------------------
+      s^3 + 3770 s^2 + 7.106e+06 s + 6.697e+09
+
+Continuous-time model.
+Pólos em:
+ans =
+        -1885 +           0i
+      -942.48 +      1632.4i
+      -942.48 -      1632.4i
+
+Ganhos do Filtro:
+ans =
+           60    0.0079997      -41.938      -113.08
+         1000      0.99964   -0.0031649       34.945
+         2500            1  -1.2968e-05       13.785
+
+>> 
+>> save resultados.mat
+>> diary off
